@@ -62,6 +62,10 @@ Afonso Tinoco (on leave in Oblivious Labs)
 
 <ul>
 <li>
+<a href="https://sites.google.com/view/miyinghuang">
+Miryam Huang</a>
+</li>
+<li>
 <a href="https://homes.cs.washington.edu/~hanjul/">
 Hanjun Li</a>
 </li>

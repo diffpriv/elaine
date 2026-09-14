@@ -14,6 +14,8 @@ Multi-Party Distributed Point Functions, Revisited.
 Elaine Shi, Tianyao Gu, Xuanye Zhang, Yue Yang, Yiping Liu, Yucheng Fu (randomized author order).
 In <strong>TCC</strong>, 2026.
 <br>
+<a href="https://eprint.iacr.org/2026/1970">[Paper]</a>
+<br>
 </li>
 
 
