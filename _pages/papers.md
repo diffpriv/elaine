@@ -6,6 +6,8 @@ permalink: /papers/
 
 <ul>
 
+
+
 <li>
 <font size="+1"><strong>
 Multi-Party Distributed Point Functions, Revisited.
@@ -15,6 +17,18 @@ Elaine Shi, Tianyao Gu, Xuanye Zhang, Yue Yang, Yiping Liu, Yucheng Fu (randomiz
 In <strong>TCC</strong>, 2026.
 <br>
 <a href="https://eprint.iacr.org/2026/1970">[Paper]</a>
+<br>
+</li>
+
+<li>
+<font size="+1"><strong>
+Fairness in the Wild: Secure Atomic Swap with External Incentives.
+</strong></font>
+<br>
+Hao Chung, Elisaweta Masserova, Elaine Shi, and Sri AravindaKrishnan Thyagarajan.
+In <strong>DISC</strong>, 2026.
+<br>
+<a href="https://eprint.iacr.org/2025/1086">[Paper]</a>
 <br>
 </li>
 
