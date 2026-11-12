@@ -16,14 +16,23 @@ Current Students
 <li>
 <a href="https://andrewkrapivin.net/">
 Andrew Krapivin
-</a>  (co-advised with William Kuszmaul) 
+</a>  
+(co-advised with William Kuszmaul) 
 </li>
 
 
 <li>
-<a href="https://changrui-mu.github.io/">
-Changrui Mu</a> 
+<a href="https://isonan-cn.github.io/">
+Yang Hu</a> 
+(co-advised with William Kuszmaul) 
 </li>
+
+<li>
+<a href="https://csd.cmu.edu/people/doctoral-student/noah-walsh">
+Noah Walsh</a> 
+(co-advised with William Kuszmaul) 
+</li>
+
 
 
 <li>
