@@ -10,6 +10,18 @@ permalink: /papers/
 
 <li>
 <font size="+1"><strong>
+A Tutorial on Oblivious Random Access Memory.
+</strong></font>
+<br>
+Elaine Shi and Srinivas Devadas.
+In <strong>Proceedings of the IEEE</strong>, 114(6): 890-911, 2026.
+<br>
+<a href="https://eprint.iacr.org/2026/2852.pdf">[Paper]</a>
+<br>
+</li>
+
+<li>
+<font size="+1"><strong>
 Multi-Party Distributed Point Functions, Revisited.
 </strong></font>
 <br>
