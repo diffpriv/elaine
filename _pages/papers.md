@@ -7,7 +7,6 @@ permalink: /papers/
 <ul>
 
 
-
 <li>
 <font size="+1"><strong>
 A Tutorial on Oblivious Random Access Memory.
