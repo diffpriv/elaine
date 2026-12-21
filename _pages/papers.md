@@ -13,7 +13,7 @@ A Tutorial on Oblivious Random Access Memory.
 </strong></font>
 <br>
 Elaine Shi and Srinivas Devadas.
-In <strong>Proceedings of the IEEE</strong>, 114(6): 890-911, 2026.
+In <strong>Proceedings of the IEEE</strong>, 2026.
 <br>
 <a href="https://eprint.iacr.org/2026/2852.pdf">[Paper]</a>
 <br>
